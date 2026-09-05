@@ -1,6 +1,6 @@
 # Saif — SaifBrand
 
-I build WordPress products and web apps, and I ship them. Two of my plugins are
+I build WordPress products and web apps, and I ship them. Three of my plugins are
 published on WordPress.org, where anyone can install them and the download
 counts below are WordPress.org's own, not mine.
 
@@ -30,6 +30,17 @@ site serve stale pages. Twenty-five automated tests cover the ways a cache can
 show one visitor another visitor's page — a logged-in session, a WooCommerce
 cart cookie, a returning commenter — and all of them have to pass before a
 release goes out.
+
+**[CODVane](https://wordpress.org/plugins/codvane/)**
+[![Version](https://img.shields.io/wordpress/plugin/v/codvane?label=version)](https://wordpress.org/plugins/codvane/)
+[![Downloads](https://img.shields.io/wordpress/plugin/dt/codvane?label=downloads)](https://wordpress.org/plugins/codvane/)
+
+Scores WooCommerce cash-on-delivery orders for risk before the shop ships them.
+If you sell COD you know the loss: you pack the goods, pay the courier, the
+customer refuses the parcel, and it comes back — freight paid both ways, nothing
+sold. Every other plugin in this space needs a paid SMS or IVR gateway and
+charges per order, which prices out exactly the shops losing the most. CODVane
+calls nothing at all: no API key, no account, no telemetry, no JavaScript.
 
 **[AccessVane](https://wordpress.org/plugins/accessvane/)**
 [![Version](https://img.shields.io/wordpress/plugin/v/accessvane?label=version)](https://wordpress.org/plugins/accessvane/)
